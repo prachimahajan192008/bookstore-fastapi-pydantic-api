@@ -1,0 +1,6 @@
+{
+  "name": "BookStore REST API & Swagger Workbench",
+  "description": "Asynchronous BookStore CRUD REST API with Pydantic-style schema validation, query filtering, OpenAPI 3.1.0 specification, and interactive Swagger UI (/docs).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
